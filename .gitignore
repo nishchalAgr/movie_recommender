@@ -2,3 +2,4 @@
 .env
 *.pickle
 /src/__pycache__
+/data
