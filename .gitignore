@@ -1,5 +1,6 @@
 .venv
 .env
 *.pickle
+*.Identifier
 /src/__pycache__
 /data
